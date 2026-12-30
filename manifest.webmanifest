@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "從熱帶到寒帶的植物特有種",
+  "short_name": "臺灣特有植物",
+  "description": "從海岸走到玉山頂的 3D 互動教育網站，認識十二種臺灣特有植物的生態意義與保育行動。",
+  "lang": "zh-TW",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d2622",
+  "theme_color": "#12312b",
+  "categories": ["education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "熱帶低地", "url": "./index.html#tropical" },
+    { "name": "雲霧森林", "url": "./index.html#cloudforest" },
+    { "name": "高山寒原", "url": "./index.html#alpine" }
+  ]
+}
